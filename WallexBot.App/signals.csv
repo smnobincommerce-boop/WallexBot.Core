@@ -1,0 +1,3 @@
+symbol,side,target_position,stop_loss,take_profit,generated_at,sequence,strategy
+BTCUSDT,BUY,0.01,85000,90000,2025-11-29T00:10:00,1,TEST
+XAUTUSDT,SELL,0.05,2400,2300,2025-11-29T00:15:00,2,TEST
